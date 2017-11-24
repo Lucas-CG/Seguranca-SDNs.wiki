@@ -3,9 +3,13 @@
 sudo mn --custom service_denial_topology.py --topo service-denial-topology --mac --controller remote
 ## Executar controlador
 ./pox.py log.level --DEBUG misc.of_tutorial
-## Mostra os fluxos
-ovs-ofctl dump-flows s1
 
+controller --max-idle=permanent ptcp:
+
+## Mostra os fluxos
+sudo ovs-ofctl dump-flows s1
+## Mostra os fluxos agregados
+sudo ovs-ofctl dump-aggregate s1
 
 # Links:
 http://homepage.smc.edu/morgan_david/cs70/assignments/mac-spoofing.htm
