@@ -1,0 +1,12 @@
+# Comandos:
+## Criar topologia
+sudo mn --custom service_denial_topology.py --topo service-denial-topology --mac
+## Executar controlador
+./pox.py log.level --DEBUG misc.of_tutorial
+## Mostra os fluxos
+ovs-ofctl dump-flows s1
+
+
+# Links:
+http://homepage.smc.edu/morgan_david/cs70/assignments/mac-spoofing.htm
+https://ismellpackets.com/category/hping/
