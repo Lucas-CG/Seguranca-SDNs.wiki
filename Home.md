@@ -10,3 +10,4 @@ ovs-ofctl dump-flows s1
 # Links:
 http://homepage.smc.edu/morgan_david/cs70/assignments/mac-spoofing.htm
 https://ismellpackets.com/category/hping/
+http://mininet.org/walkthrough/#other-switch-types
