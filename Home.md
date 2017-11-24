@@ -6,9 +6,9 @@ sudo mn --custom service_denial_topology.py --topo service-denial-topology --mac
 
 controller --max-idle=permanent ptcp:
 
-## Mostra os fluxos
+## Mostrar os fluxos
 sudo ovs-ofctl dump-flows s1
-## Mostra os fluxos agregados
+## Mostrar os fluxos agregados
 sudo ovs-ofctl dump-aggregate s1
 
 # Links:
