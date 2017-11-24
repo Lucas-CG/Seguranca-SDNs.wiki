@@ -1,6 +1,6 @@
 # Comandos:
 ## Criar topologia
-sudo mn --custom service_denial_topology.py --topo service-denial-topology --mac
+sudo mn --custom service_denial_topology.py --topo service-denial-topology --mac --controller remote
 ## Executar controlador
 ./pox.py log.level --DEBUG misc.of_tutorial
 ## Mostra os fluxos
