@@ -1,7 +1,11 @@
 # Comandos:
 ## Criar topologia
+### DoS
 sudo mn --custom service_denial_topology.py --topo service-denial-topology --mac --controller remote
 (adicionar --link=tc para quando quisermos configurar parâmetros dos links, como delay e taxa de transmissão de dados).
+
+### Information Leak
+sudo mn --custom information_leak_topology.py --topo information-leak-topology --mac --link=tc --controller remote
 
 ## Executar controlador
 ./pox.py log.level --DEBUG misc.of_tutorial
