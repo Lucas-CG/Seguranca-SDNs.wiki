@@ -1,6 +1,8 @@
 # Comandos:
 ## Criar topologia
 sudo mn --custom service_denial_topology.py --topo service-denial-topology --mac --controller remote
+(adicionar --link=tc para quando quisermos configurar parâmetros dos links, como delay e taxa de transmissão de dados).
+
 ## Executar controlador
 ./pox.py log.level --DEBUG misc.of_tutorial
 
