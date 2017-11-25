@@ -17,6 +17,9 @@ sudo ovs-ofctl dump-flows s1
 ## Mostrar os fluxos agregados
 sudo ovs-ofctl dump-aggregate s1
 
+## TCPDump
+tcpdump -i #hw-addres -w #log_file
+
 # Links:
 http://homepage.smc.edu/morgan_david/cs70/assignments/mac-spoofing.htm
 
