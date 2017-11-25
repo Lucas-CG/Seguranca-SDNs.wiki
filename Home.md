@@ -46,3 +46,6 @@ http://www.brianlinkletter.com/how-to-use-miniedit-mininets-graphical-user-inter
 
 ### Artigo interessante:
 http://www.ijritcc.org/download/browse/Volume_5_Issues/May_17_Volume_5_Issue_5/1494656188_13-05-2017.pdf
+
+### Problema ao inicializar os switches:
+https://github.com/mininet/mininet/issues/726
