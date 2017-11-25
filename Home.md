@@ -25,3 +25,5 @@ http://netcat.sourceforge.net/
 https://www.digitalocean.com/community/tutorials/how-to-use-netcat-to-establish-and-test-tcp-and-udp-connections-on-a-vps
 
 http://www.thegeekstuff.com/2012/04/nc-command-examples/?utm_source=feedburner
+
+http://www.techniqal.com/blog/2005/06/20/simple-python-socket-test/
