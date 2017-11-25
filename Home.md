@@ -43,3 +43,6 @@ http://nullege.com/codes/search/mininet.topo.Topo.addLink
 https://haryachyy.wordpress.com/2014/07/02/learning-pox-network-virtualization/
 
 http://www.brianlinkletter.com/how-to-use-miniedit-mininets-graphical-user-interface/
+
+### Artigo interessante:
+http://www.ijritcc.org/download/browse/Volume_5_Issues/May_17_Volume_5_Issue_5/1494656188_13-05-2017.pdf
