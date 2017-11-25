@@ -23,3 +23,5 @@ http://www.thegeekstuff.com/2011/03/sar-examples/?utm_source=feedburner
 http://netcat.sourceforge.net/
 
 https://www.digitalocean.com/community/tutorials/how-to-use-netcat-to-establish-and-test-tcp-and-udp-connections-on-a-vps
+
+http://www.thegeekstuff.com/2012/04/nc-command-examples/?utm_source=feedburner
