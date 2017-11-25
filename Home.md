@@ -13,7 +13,13 @@ sudo ovs-ofctl dump-aggregate s1
 
 # Links:
 http://homepage.smc.edu/morgan_david/cs70/assignments/mac-spoofing.htm
+
 https://ismellpackets.com/category/hping/
+
 http://mininet.org/walkthrough/#other-switch-types
+
 http://www.thegeekstuff.com/2011/03/sar-examples/?utm_source=feedburner
+
 http://netcat.sourceforge.net/
+
+https://www.digitalocean.com/community/tutorials/how-to-use-netcat-to-establish-and-test-tcp-and-udp-connections-on-a-vps
