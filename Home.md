@@ -19,6 +19,20 @@ sudo ovs-ofctl dump-aggregate s1
 
 ## TCPDump
 tcpdump -i #hw-addres -w #log_file
+### h2
+tcpdump icmp -i h2-eth0 -w h2-permanent-log
+tcpdump icmp -i h2-eth0 > h2-240-log
+### s1
+tcpdump icmp -i s1-eth1 -w s1-permanent-log
+tcpdump icmp -i s1-eth1 > s1-240-log
+
+## de binário pra txt
+tcpdump icmp -qns 0 -r s1-log > log.txt
+## h3ping
+hping3 --flood --rand-source 10.0.0.2 --icmp& sleep 300; killall -9 hping3
+
+## Contar linhas
+awk 'END {print NR,"lines"}' log.txt
 
 # Links:
 http://homepage.smc.edu/morgan_david/cs70/assignments/mac-spoofing.htm
