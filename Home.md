@@ -34,6 +34,10 @@ hping3 --flood --rand-source 10.0.0.2 --icmp& sleep 300; killall -9 hping3
 ## Contar linhas
 awk 'END {print NR,"lines"}' log.txt
 
+## Filtro do Wireshark para coletar apenas pacotes do OpenFlow sem echo request/reply
+
+of and not (of10.echo_request.type or of10.echo_reply.type)
+
 # Links:
 http://homepage.smc.edu/morgan_david/cs70/assignments/mac-spoofing.htm
 
