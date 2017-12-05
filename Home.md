@@ -7,8 +7,11 @@ sudo mn --custom service_denial_topology.py --topo service-denial-topology --mac
 ### Vazamento de Informações
 sudo mn --custom information_leak_topology.py --topo information-leak-topology --mac --link=tc --controller remote --switch ovsk
 
-## Executar controlador
+## Executar controlador do tutorial
 ./pox.py log.level --DEBUG misc.of_tutorial
+
+## Executar controlador agregador
+./pox,py log.level --DEBUG forwarding.l3_aggregating
 
 controller --max-idle=permanent ptcp:
 
