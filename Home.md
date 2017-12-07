@@ -5,6 +5,13 @@
 sudo python l2_dos.py
 #### Controlador
 sudo controller --max-idle=permanent ptcp:
+#### Ataque
+##### h1
+hping3 --flood --rand-source 10.0.0.2 --icmp& sleep 300; killall -9 hping3
+##### h2
+tcpdump icmp -i h2-eth0 -w h2-permanent-log
+##### s1
+tcpdump icmp -i s1-eth1 -w s1-permanent-log
 
 ### Vazamento de Informações
 sudo mn --custom information_leak_topology.py --topo information-leak-topology --mac --link=tc --controller remote --switch ovsk
